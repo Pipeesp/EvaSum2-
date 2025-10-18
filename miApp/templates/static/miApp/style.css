@@ -1,0 +1,107 @@
+body {
+    background-color: #1a1a2e; 
+    color: #ffffff; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar {
+    border-bottom: 3px solid #e94560; 
+}
+
+.navbar-brand {
+    color: #ffffff !important; 
+    font-weight: bold;
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+    text-shadow: 1px 1px 2px #000000;
+}
+
+.navbar-nav .nav-link {
+    color: #ffffff !important;
+    transition: color 0.3s, background-color 0.3s;
+    font-weight: 500;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #e94560 !important;
+    background-color: #2c2c4b;
+    border-radius: 5px;
+}
+
+.card {
+    background-color: #2c2c4b;
+    color: #ffffff;
+    border: 1px solid #3d3d5c;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    transition: transform 0.3s, box-shadow 0.3s;
+    height: 100%;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 16px rgba(233, 69, 96, 0.6);
+}
+
+.card-img-top {
+    background-color: #0f101c;
+    padding: 15px;
+    max-height: 200px;
+    object-fit: contain;
+}
+
+.card-body {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+}
+
+.card-body h5 {
+    color: #0f4c75;
+    font-weight: 700;
+    font-size: 1.15rem;
+}
+
+.card-body p {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: #e94560;
+}
+
+.btn-primary {
+    background-color: #e94560;
+    border-color: #e94560;
+    font-weight: bold;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #ff6a80;
+    border-color: #ff6a80;
+}
+
+.detalle-card {
+    background-color: #2c2c4b;
+    border: 1px solid #e94560;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+.detalle-card h2 {
+    color: #e94560;
+    font-weight: bold;
+}
+
+.detalle-card p strong {
+    color: #0f4c75;
+}
+
+.img-fluid {
+    border-radius: 15px 0 0 15px;
+    max-height: 400px;
+    object-fit: contain;
+    padding: 15px;
+    background-color: #0f101c;
+}

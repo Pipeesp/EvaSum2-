@@ -1,0 +1,28 @@
+{% extends "miApp/base.html" %}
+{% block title %}{{ producto.nombre }} | Tienda Gamer{% endblock %}
+
+{% block content %}
+
+<div class="row justify-content-center">
+    <div class="col-md-8">
+        <h1 class="text-center mb-4" style="color: #ed217c;">Detalle de {{ producto.nombre }}</h1>
+        <div class="card mb-4 p-4" style="background-color: #2b2b4e; color: #fff; border: 1px solid #ed217c;">
+            <div class="row g-0">
+                <div class="col-md-4">
+                    <img src="{{ producto.imagen.url }}" class="img-fluid rounded-start" alt="{{ producto.nombre }}">
+                </div>
+                <div class="col-md-8">
+                    <div class="card-body">
+                        <h2 class="card-title">{{ producto.nombre }}</h2>
+                        <p class="card-text">{{ producto.descripcion }}</p>
+                        <p class="card-text"><strong>Precio:</strong> <span style="font-size: 1.5em; color: #ffeb3b;">${{ producto.precio }}</span></p>
+                        <p class="card-text"><strong>Stock:</strong> {{ producto.stock }} unidades</p>
+                        <a href="/" class="btn mt-3" style="background-color: #ed217c; border-color: #ed217c;">Volver al inicio</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+{% endblock %}
